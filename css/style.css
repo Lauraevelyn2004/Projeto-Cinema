@@ -1,0 +1,87 @@
+/* 6.8 - Família da fonte de todo o site */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* 6.3 - Cor dos filmes que estreiam hoje */
+.hoje {
+    color: darkgreen;
+}
+
+/* 6.4 - Cor dos filmes que estreiam amanhã */
+.amanha {
+    color: darkblue;
+}
+
+/* 6.5 - Remove sublinhado de todos os links */
+a {
+    text-decoration: none;
+}
+
+/* 6.6 - Cor dos links dentro do título h2 */
+h2 a {
+    color: royalblue;
+}
+
+/* 6.7 - Aumenta fonte dos parágrafos para 20px */
+p {
+    font-size: 20px;
+}
+
+/* 6.9 - Estilizações extras */
+body {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 3px solid #333;
+    padding-bottom: 10px;
+}
+
+h2 {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+h2:hover {
+    transform: translateX(10px);
+}
+
+p {
+    background-color: #fff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border-left: 4px solid #ccc;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.hoje {
+    border-left-color: darkgreen;
+}
+
+.amanha {
+    border-left-color: darkblue;
+}
+
+a[href*="index.html"] {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    transition: background-color 0.3s;
+}
+
+a[href*="index.html"]:hover {
+    background-color: #555;
+}
